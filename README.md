@@ -223,6 +223,12 @@ git clone https://github.com/AnshulSilhare/sql-data-warehouse-project.git
 
 ---
 
+## 🙏 Acknowledgment
+
+Built by following the **Data With Baraa** *SQL Data Warehouse* course project (Baraa Khatib Salkini), which provides the source CRM/ERP datasets and the Medallion (Bronze / Silver / Gold) approach.
+
+---
+
 ## 📄 License
 
 This project is licensed under the **MIT License** — feel free to use, fork, and build on it with attribution.
